@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-grpc
-  version: "1.2.21"
+  version: "1.2.22"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-grpc/django_grpc-${{ version }}.tar.gz
-  sha256: 42e1ceb0b203d51a17b9dad5ea9e7ae59e00746dfc1fab85eb035d75c7f3f6e0
+  sha256: 7dadccd50b8388f1a03cbe31e73b9ee1d06fe8088ac3574ebb8356faf28b285f
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
